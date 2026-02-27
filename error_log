@@ -1,0 +1,44 @@
+[29-Mar-2025 05:24:27 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/conn.php on line 3
+[29-Mar-2025 05:24:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php:3
+Stack trace:
+#0 /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/index.php(3): include()
+#1 {main}
+  thrown in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php on line 3
+[29-Mar-2025 05:24:35 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/conn.php on line 3
+[29-Mar-2025 05:24:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php:3
+Stack trace:
+#0 /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/index.php(3): include()
+#1 {main}
+  thrown in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php on line 3
+[29-Mar-2025 05:35:58 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/conn.php on line 3
+[29-Mar-2025 05:35:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php:3
+Stack trace:
+#0 /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/index.php(3): include()
+#1 {main}
+  thrown in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php on line 3
+[29-Mar-2025 05:36:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/conn.php on line 3
+[29-Mar-2025 05:36:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on boolean in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php:3
+Stack trace:
+#0 /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/index.php(3): include()
+#1 {main}
+  thrown in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/database.php on line 3
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33
+[29-Mar-2025 05:53:58 UTC] PHP Notice:  Undefined index: name_1 in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/staff.php on line 33

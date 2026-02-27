@@ -1,0 +1,72 @@
+[29-Mar-2025 06:06:53 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 18
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 24
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 30
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 36
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 42
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 48
+[29-Mar-2025 06:06:53 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 54
+[29-Mar-2025 06:06:54 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:09:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:10:00 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:10:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:10:00 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:10:15 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:10:43 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:10:43 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:10:43 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:10:53 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:11:33 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:11:47 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:11:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:11:47 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:12:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:12:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:12:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:12:36 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:14:57 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:08 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:15:09 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:15:14 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:24 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:15:24 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:15:27 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:35 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:37 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:52 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:15:52 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:15:52 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:17:05 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:19:36 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:19:47 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:19:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 21
+[29-Mar-2025 06:19:48 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 24
+[29-Mar-2025 06:19:57 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:22:20 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:22:28 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:22:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 13
+[29-Mar-2025 06:22:28 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 16
+[29-Mar-2025 06:22:38 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:22:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 13
+[29-Mar-2025 06:22:38 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 16
+[29-Mar-2025 06:22:41 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:24:03 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/conn.php on line 3
+[29-Mar-2025 06:24:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 13
+[29-Mar-2025 06:24:03 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, boolean given in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 16
+[29-Mar-2025 06:27:56 UTC] PHP Notice:  Undefined index: g-recaptcha-response in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/admin.php on line 12
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 18
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 24
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 30
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 36
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 42
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 48
+[29-Mar-2025 06:28:26 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 54
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 18
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 24
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 30
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 36
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 42
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 48
+[29-Mar-2025 06:52:07 UTC] PHP Notice:  Undefined variable: currentPage in /home/dfzs8a5lehnv/public_html/gicagastyamuni.in/admin/sidebar.php on line 54
