@@ -1,5 +1,6 @@
 <?php
 include("conn.php");
+session_start();
 
 if (!empty($_SESSION["id"])) {
     header("Location:index.php");
@@ -9,34 +10,29 @@ if (!empty($_SESSION["id"])) {
 if (isset($_POST["submit"])) {
     $usernamemail = $_POST["usernamemail"];
     $password = $_POST["adminpass"];
-    $recaptchaResponse = $_POST['g-recaptcha-response'];
 
-    $secretKey = "6Lf8XwMrAAAAAEWLsxDL_IX8clyPlw5NIVOyfz_9";
-    $verifyResponse = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$recaptchaResponse");
-    $responseData = json_decode($verifyResponse);
+    // Direct login without reCAPTCHA
+    $result = mysqli_query($conn, "SELECT * FROM user_admin WHERE username = '$usernamemail' OR email = '$usernamemail'");
 
-    if (!$responseData->success) {
-        echo "<script>alert('reCAPTCHA verification failed. Please try again.');</script>";
-    } else {
-        $result = mysqli_query($conn, "SELECT * FROM user_admin WHERE username = '$usernamemail' OR email = '$usernamemail'");
+    if (!$result) {
+        die("Query failed: " . mysqli_error($conn));
+    }
 
-        if (!$result) {
-            die("Query failed: " . mysqli_error($conn));
-        }
+    if (mysqli_num_rows($result) > 0) {
+        $data = mysqli_fetch_assoc($result);
 
-        if (mysqli_num_rows($result) > 0) {
-            $data = mysqli_fetch_assoc($result);
-            if ($password == $data["password"]) { // Consider using password_hash() in production
-                $_SESSION["login"] = true;
-                $_SESSION["id"] = $data["id"];
-                header("Location: index.php");
-                exit();
-            } else {
-                echo "<script>alert('Wrong Password');</script>";
-            }
+        if ($password == $data["password"]) { 
+            // ⚠️ Use password_hash in production
+            $_SESSION["login"] = true;
+            $_SESSION["id"] = $data["id"];
+
+            header("Location: index.php");
+            exit();
         } else {
-            echo "<script>alert('Username not registered');</script>";
+            echo "<script>alert('Wrong Password');</script>";
         }
+    } else {
+        echo "<script>alert('Username not registered');</script>";
     }
 }
 ?>
@@ -68,7 +64,7 @@ if (isset($_POST["submit"])) {
                 <input type="password" placeholder="Enter Your Password..." name="adminpass" id="adminpass" class="form-control">
                 <div id="password-error" class="error"></div>
             </div>
-            <div class="g-recaptcha" data-sitekey="6Lf8XwMrAAAAACTtZ6DGHodi_OkghywlOifFtUyu"></div>
+            <!-- <div class="g-recaptcha" data-sitekey="6Lf8XwMrAAAAACTtZ6DGHodi_OkghywlOifFtUyu"></div> -->
             <button type="submit" name="submit" class="btn btn-primary btn-block">Sign In</button>
         </form>
     </div>

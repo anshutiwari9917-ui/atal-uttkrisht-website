@@ -15,6 +15,6 @@ $sql = "SELECT * FROM news_db LIMIT 3";
 $news = $conn->query($sql);
 ?>
 <?php
-$sql = "SELECT * FROM gallery_db 3,6,8";
+$sql = "SELECT * FROM gallery_db ";
 $gallery = $conn->query($sql);
 ?>
